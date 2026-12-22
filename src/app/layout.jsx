@@ -40,6 +40,14 @@ export const metadata = {
     description: 'The ultimate online platform for mock aptitude tests, interview prep, and skill assessments.',
     url: '/',
     siteName: 'Aptiflux',
+    images: [
+      {
+        url: '/images/og.webp',
+        width: 1200,
+        height: 630,
+        alt: 'Aptiflux Platform | Master Your Aptitude',
+      },
+    ],
     locale: 'en_US',
     type: 'website',
   },
@@ -47,6 +55,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Aptiflux Platform | Master Your Aptitude',
     description: 'The ultimate online platform for mock aptitude tests, interview prep, and skill assessments.',
+    images: ['/images/og.webp'],
     creator: '@aptiflux',
   },
   robots: {
